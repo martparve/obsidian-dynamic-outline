@@ -2,6 +2,8 @@
 
 This [Obsidian](https://obsidian.md/) plugin displays a floating table of contents for quicker navigation within your notes.
 
+> **This is a fork** of [theopavlove/obsidian-dynamic-outline](https://github.com/theopavlove/obsidian-dynamic-outline) with added editing features. The outline is no longer read-only: you can collapse/expand everything at once, drag sections to reorder them in the document, and drag headings sideways to change their level. See [Fork additions](#fork-additions) for details.
+
 ![](./assets/dynamic-outline-cover-light.png)
 
 ## Features
@@ -19,6 +21,22 @@ Enjoy a seamless experience from the start, or customize it precisely to your ne
 -   **Adaptive behavior:** Reveal on file open, toggle on hover, auto-hide, and more.
 
 -   **Rich personalization:** Customize colors, layout, and more using the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin.
+
+## Fork additions
+
+These features were added in this fork on top of the original plugin. They turn the outline from a navigation-only panel into a lightweight structure editor:
+
+-   **Collapse / expand all:** A single toolbar toggle in the outline window folds or unfolds every heading at once, so you can switch between a high-level map and the full structure in one click.
+
+-   **Drag to reorder sections:** Drag a heading in the outline to move its entire section (the heading and everything under it) to a new position. The reorder is applied to the underlying note, not just the outline view.
+
+-   **Drag to change heading level:** Drag a heading horizontally to promote or demote it. An alignment ruler shows the target level as you drag, and the heading level is updated in the document.
+
+-   **Scroll position preserved on rearrange:** After reordering a section, the outline keeps its scroll position instead of jumping back to the top.
+
+-   **Drag affordance:** Headings show a grab cursor so it is clear they can be dragged, while collapse icons stay reliably clickable and are not intercepted by drag detection.
+
+The single-top-level detection used for level changes is hardened against notes with mixed or stray heading levels.
 
 ## Usage
 
